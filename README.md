@@ -28,3 +28,12 @@ Fetus — это **локальный** ИИ-ассистент, который 
 2. Запусти Ollama: ollama serve
 3. Запусти сервер: python app_server.py
 4. Открой `https://127.0.0.1:8000`
+
+<img width="607" height="418" alt="image" src="https://github.com/user-attachments/assets/9ecd117b-041e-4548-b203-ae72f75e06b4" />
+
+<img width="616" height="510" alt="image" src="https://github.com/user-attachments/assets/c180fc7f-b049-4c85-ad61-edbcf2ef74c9" />
+
+<img width="588" height="674" alt="image" src="https://github.com/user-attachments/assets/a207bf07-8fc9-4948-8de1-60db39054189" />
+
+<img width="606" height="633" alt="image" src="https://github.com/user-attachments/assets/7ea699d6-b704-4fdd-bd41-72e9e5912e8d" />
+
